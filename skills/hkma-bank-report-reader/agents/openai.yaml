@@ -1,0 +1,4 @@
+interface:
+  display_name: "HKMA 銀行財報檢索"
+  short_description: "在 HKMA VPR 站點檢索銀行年報與中期報告連結。"
+  default_prompt: "從 HKMA VPR 網站搜尋指定香港銀行（繁體中文）並彙整年報與半年報連結。"
